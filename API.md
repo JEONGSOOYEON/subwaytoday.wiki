@@ -23,7 +23,7 @@ Save User's sandwich combination in mongodb.
 <br><br>
 
 
-### 3️⃣ Show my sandwich combination
+### 3️⃣ Show my combination
 
 ***
 You can see your own combination in check page.
