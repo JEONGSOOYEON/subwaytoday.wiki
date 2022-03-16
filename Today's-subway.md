@@ -1,5 +1,10 @@
 Welcome to the subwaytoday wiki!
 
+For those who struggling with Subway's various choices.<br>
+Aren't you curious about other people's best Subway combinations?<br>
+It's a site where you can see various recommendations!<br>
+
+
 ## 🥪 소개
 + 서브웨이 샌드위치의 나만의 꿀조합을 직접 추천해주는 서비스
 + 유저가 직접 제작한 꿀조합을 보여주고 개인 코멘트 작성 기능 및 해당 조합에 좋아요 표시
