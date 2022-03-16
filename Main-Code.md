@@ -8,6 +8,7 @@ Using the same Flask GET grammar, saving each ingredients data in the different 
   + a_sauce
   + a_sauce
 <details><summary>Click Me</summary>
+
 ```python
 @app.route('/api/list/sandwich', methods=['GET'])
 def all_sandwich():
@@ -15,6 +16,7 @@ def all_sandwich():
     return jsonify({'all_sandwich': sandwiches})
 ```
 </details>
+
 <br>
 ### Save Userchoice
 ```python
