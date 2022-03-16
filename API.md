@@ -1,4 +1,6 @@
-### ☝🏻 Scrawling data
+### 1️⃣ Scrawling data
+***
+
 Scrawling each kind of ingredients information from Subway official home page.
 
 |Function|Methond|URL|Response|
@@ -8,7 +10,10 @@ Scrawling each kind of ingredients information from Subway official home page.
 |Show sauce|GET|/api/list/sauce|{'all_sauce': sauces}|
 |Show cheese|GET|/api/list/cheese|{'all_cheese': cheese}|
 
-### Save Userchoice
+### 2️⃣ Save Userchoice
+***
+
 |Function|Methond|URL|Response|
 |--------|-------|---|--------|
 |Save Choice|POST|/menu|{'result': 'success'}|
+
