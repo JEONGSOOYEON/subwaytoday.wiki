@@ -18,7 +18,7 @@ def all_sandwich():
 </details> 
 
 ### Save Userchoice
-Save user's own combination in userchoice db. <br>(Sandwich, Bread, Sauce, Cheese, Comment, Sandwich img)<br>
+Save user's own combination in userchoice db. <br> Saving data list: sandwich, bread, sauce, cheese, comment, sandwich img)<br>
 User can choose many sauces, bring choices in **list**. <br>
 Except sauce, user just can choose one of each category.
 <details><summary>Click Me</summary>
