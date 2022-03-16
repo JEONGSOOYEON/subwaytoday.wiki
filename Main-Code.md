@@ -19,6 +19,7 @@ def all_sandwich():
 
 ### Save Userchoice
 <details><summary>Click Me</summary>
+
 ```python
 @app.route('/menu', methods=['POST'])
 def menuPost():
