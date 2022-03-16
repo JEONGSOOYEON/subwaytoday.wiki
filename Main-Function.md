@@ -15,7 +15,7 @@ It's our Main Function
 
 
 ## 📃 List
-
+![list](https://user-images.githubusercontent.com/78246605/158602184-7e083a88-92d6-43d3-a7df-c5b57263a267.gif)
 
 
 
