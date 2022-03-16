@@ -1,7 +1,7 @@
 ## 🔗 Flask
 ***
 ### Scrawling data<br>
-Saving each ingredients data in the different mongodb collection.
+Using the same Flask GET grammar, saving each ingredients data in the different mongodb collection.
 + Collection name
   + a_sandwich
   + a_bread
@@ -11,4 +11,7 @@ Saving each ingredients data in the different mongodb collection.
 @app.route('/api/list/sandwich', methods=['GET'])
 def all_sandwich():
     sandwiches = list(db.a_sandwich.find({}, {'_id': False}))
-    return jsonify({'all_sandwich': sandwiches})
+    return jsonify({'all_sandwich': sandwiches}). 
+
+<br><br>
+### Savi Userchoice
