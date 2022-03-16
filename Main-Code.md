@@ -2,11 +2,6 @@
 ***
 ### Scrawling data<br>
 Saving each ingredients data in the different mongodb collection.
-+ Collection name
-  + a_sandwich
-  + a_bread
-  + a_sauce
-  + a_sauce
 <details><summary>Click Me(python)</summary>
 
 ```python
