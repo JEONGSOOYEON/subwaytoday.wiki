@@ -81,7 +81,8 @@ Save user's own combination in userchoice db. <br>
 
 Can choose many sauces, bring user's choice in **list**. <br>
 Except sauce, user just can choose one of each category.<br>
-Have to bring just img element from sandwich category, make another name for the same sandwich as img_find.
+Have to bring just img element from sandwich category, <br>
+make another name for the same sandwich as img_find.
 
 <details><summary>Click Me(python)</summary>
 
