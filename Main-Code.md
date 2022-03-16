@@ -79,9 +79,10 @@ function showSandwiches() {
 Save user's own combination in userchoice db. <br> 
 + Saving data list: sandwich, bread, sauce, cheese, comment, sandwich img<br> 
 
-
 Can choose many sauces, bring user's choice in **list**. <br>
-Except sauce, user just can choose one of each category.
+Except sauce, user just can choose one of each category.<br>
+Have to bring just img element from sandwich category, make another name for the same sandwich as img_find.
+
 <details><summary>Click Me(python)</summary>
 
 ```python
