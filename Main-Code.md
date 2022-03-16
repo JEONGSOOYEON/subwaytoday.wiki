@@ -15,7 +15,5 @@ def all_sandwich():
     return jsonify({'all_sandwich': sandwiches})
 </code>
 </pre>
-
-<br><br>
-
+<br>
 ### Save Userchoice
