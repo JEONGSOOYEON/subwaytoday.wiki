@@ -77,6 +77,8 @@ function showSandwiches() {
 ```
 </details> 
 
+***
+
 
 ### Save Userchoice
 Save user's own combination in userchoice db. <br> 
@@ -160,7 +162,7 @@ submitButton.addEventListener("click", gogo);
 ```
 </details>
 
-
+***
 
 ### Show my combination<br>
 You can see your own combination.
@@ -319,15 +321,9 @@ function showResult() {
                     class="img-tape"
                     src="../static/img/resultpage/tape.png"
             />
-          </div>
-
-          
-
-`;
-
+          </div>`;
         $(".result-box").append(temp_html);
       }
-
     },
   });
 }
