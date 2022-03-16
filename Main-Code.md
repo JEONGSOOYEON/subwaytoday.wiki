@@ -7,11 +7,37 @@ Using the same Flask GET grammar, saving each ingredients data in the different 
   + a_bread
   + a_sauce
   + a_sauce
-
+<details><summary>Click Me</summary>
 ```python
 @app.route('/api/list/sandwich', methods=['GET'])
 def all_sandwich():
     sandwiches = list(db.a_sandwich.find({}, {'_id': False}))
     return jsonify({'all_sandwich': sandwiches})
 ```
+</details>
 <br>
+### Save Userchoice
+```python
+@app.route('/menu', methods=['POST'])
+def menuPost():
+    sandwich_receive = request.form['sandwich_give']
+    bread_receive = request.form['bread_give']
+    sauce_receive = request.form.getlist('sauce_give')
+    cheese_receive = request.form['cheese_give']
+    comment_receive = request.form['comment_give']
+    img_find = request.form['find_give']
+    user = db.a_sandwich.find_one({'name': img_find})['img']
+
+
+    doc = {
+        'sandwich': sandwich_receive,
+        'bread': bread_receive,
+        'sauce': sauce_receive,
+        'cheese': cheese_receive,
+        'comment': comment_receive,
+        'img': user,
+        'like': 0,
+    }
+    db.userchoice.insert_one(doc)
+    return jsonify({'result': 'success'})
+```
