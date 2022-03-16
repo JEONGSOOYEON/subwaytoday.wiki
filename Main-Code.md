@@ -15,9 +15,8 @@ def all_sandwich():
     sandwiches = list(db.a_sandwich.find({}, {'_id': False}))
     return jsonify({'all_sandwich': sandwiches})
 ```
-</details>
+</details>. 
 
-<br> 
 ### Save Userchoice
 <details><summary>Click Me</summary>
 ```python
