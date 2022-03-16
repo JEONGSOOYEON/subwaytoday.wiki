@@ -162,7 +162,7 @@ submitButton.addEventListener("click", gogo);
 ***
 
 ### Show my combination<br>
-You can see your own combination.
+
 <details><summary>Click Me(python)</summary>
 
 ```python
@@ -329,7 +329,6 @@ function showResult() {
 
 ***
 ### Show Latest Combination
-Show all latest sandwich combinations.
 <details><summary>Click Me(python)</summary>
 
 ```python
@@ -480,7 +479,7 @@ function showRecent() {
 
 ***
 ### Show the Best Sandwich Combination (TOP 10)
-Show Top 10 sandwich combinations. (in the order of popularity)
+Show Top 10 sandwich combinations. (In the order of popularity)
 <details><summary>Click Me(python)</summary>
 
 ```python
@@ -635,7 +634,7 @@ function showPopular() {
 
 ***
 ### Click Like Button in the Lastest page
-Response preference clicking by Like Button in the Lastest page.
+
 <details><summary>Click Me(python)</summary>
 
 ```python
@@ -670,7 +669,7 @@ function likeSandwich(id) {
 
 ***
 ### Click Like Button in the Best Sandwich Combination page
-Response preference clicking by Like Button in the Best Sandwich Combination page.
+
 <details><summary>Click Me(python)</summary>
 
 ```python
