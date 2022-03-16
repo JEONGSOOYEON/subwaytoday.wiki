@@ -10,6 +10,8 @@ Scrawling each kind of ingredients information from Subway official home page.
 |Show sauce|GET|/api/list/sauce|{'all_sauce': sauces}|
 |Show cheese|GET|/api/list/cheese|{'all_cheese': cheese}|
 
+</br>
+</br>
 
 
 ### 2️⃣ Save Userchoice
