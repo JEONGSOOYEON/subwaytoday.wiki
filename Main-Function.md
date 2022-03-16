@@ -8,6 +8,7 @@ It's our Main Function
 
 
 ## 📃 List
+![list](https://user-images.githubusercontent.com/78246605/158544417-3a0e5231-d61a-4d7e-8aad-e4d5b23a4e59.gif)
 
 
 ## 🔍 Search
