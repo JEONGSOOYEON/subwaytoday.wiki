@@ -17,7 +17,7 @@ def all_sandwich():
 ```
 </details>
 
-<br>
+<br>. 
 ### Save Userchoice
 <details><summary>Click Me</summary>
 ```python
