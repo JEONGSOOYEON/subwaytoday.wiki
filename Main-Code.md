@@ -29,8 +29,6 @@ def menuPost():
     comment_receive = request.form['comment_give']
     img_find = request.form['find_give']
     user = db.a_sandwich.find_one({'name': img_find})['img']
-
-
     doc = {
         'sandwich': sandwich_receive,
         'bread': bread_receive,
