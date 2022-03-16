@@ -19,6 +19,7 @@ def all_sandwich():
 
 <br>
 ### Save Userchoice
+<details><summary>Click Me</summary>
 ```python
 @app.route('/menu', methods=['POST'])
 def menuPost():
@@ -43,3 +44,4 @@ def menuPost():
     db.userchoice.insert_one(doc)
     return jsonify({'result': 'success'})
 ```
+</details>
