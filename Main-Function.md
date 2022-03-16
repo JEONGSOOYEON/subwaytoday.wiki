@@ -21,7 +21,7 @@ It's our Main Function
 
 
 ## 🔍 Search
-
+![search](https://user-images.githubusercontent.com/78246605/158545111-207417ca-aae6-4b01-bccb-ffcbfdf01445.gif)
 
 
 
