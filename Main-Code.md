@@ -7,7 +7,6 @@ Saving each ingredients data in the different mongodb collection.
   + a_bread
   + a_sauce
   + a_sauce
-<br>
 ```python
 @app.route('/api/list/sandwich', methods=['GET'])
 def all_sandwich():
