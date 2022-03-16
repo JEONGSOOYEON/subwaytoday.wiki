@@ -7,7 +7,7 @@ Saving each ingredients data in the different mongodb collection.
   + a_bread
   + a_sauce
   + a_sauce
-<details><summary>Click Me</summary>
+<details><summary>Click Me(python)</summary>
 
 ```python
 @app.route('/api/list/sandwich', methods=['GET'])
@@ -16,6 +16,67 @@ def all_sandwich():
     return jsonify({'all_sandwich': sandwiches})
 ```
 </details> 
+<details><summary>Click Me(ajax)</summary>
+
+```js
+$(document).ready(function () {
+  showSandwiches();
+  showBreads();
+  showSauces();
+  showCheese();
+});
+// 샌드위치 조합 요청
+function showSandwiches() {
+  $.ajax({
+    type: "GET",
+    url: "api/list/sandwich",
+    data: {},
+    success: function (response) {
+      let sandwiches = response["all_sandwich"];
+      for (let i = 0; i < sandwiches.length; i++) {
+        let img = sandwiches[i]["img"];
+        let name = sandwiches[i]["name"];
+        let calories = sandwiches[i]["calorie"];
+        let summary = sandwiches[i]["summary"];
+
+        let temp_html = `<div class="SandwichMenu">
+                                  <div class="background">
+                                      <div class="firstimg">
+                                          <div class="top">
+                                              <span class="topName">${summary}</span>
+                                              <span>${calories}</span>
+                                          </div>
+                                          <img class="sandwichimg" src="${img}"/>
+                                      </div>
+                                  </div>
+                                  <div>
+                                      <button class="select" value="menu01">${name}</button>
+                                  </div>
+                              </div>
+                              <script>
+                              var sandwichLinks = document.querySelectorAll(".select");
+
+                              function MenuSelect(main) {
+                                var SandwichMenu = document.querySelector(".sandwich");
+                                if (SandwichMenu) {
+                                  SandwichMenu.classList.remove("sandwich");
+                                }
+                                this.classList.add("sandwich");
+                                
+                              }
+                              
+                              for (var i = 0; i < sandwichLinks.length; i++) {
+                                sandwichLinks[i].addEventListener("click", MenuSelect);
+                              }
+                              </script>`;
+        $("#tab1").append(temp_html);
+      }
+    },
+  });
+}
+```
+</details> 
+
 
 ### Save Userchoice
 Save user's own combination in userchoice db. <br> 
