@@ -1,6 +1,6 @@
 ## 🔗 Flask
 ***
-### Scrawling data<br>
+### 🖥 Scrawling data<br>
 Saving each ingredients data in the different mongodb collection.
 <details><summary>Click Me(python)</summary>
 
@@ -75,7 +75,7 @@ function showSandwiches() {
 ***
 
 
-### Save Userchoice
+### 👍🏻 Save Userchoice
 Save user's own combination in userchoice db. <br> 
 + Saving data list: sandwich, bread, sauce, cheese, comment, sandwich img<br> 
 
@@ -161,7 +161,7 @@ submitButton.addEventListener("click", gogo);
 
 ***
 
-### Show my combination<br>
+### 🥪 Show my combination<br>
 
 <details><summary>Click Me(python)</summary>
 
@@ -328,7 +328,7 @@ function showResult() {
 </details>
 
 ***
-### Show Latest Combination
+### 🆕 Show Latest Combination
 <details><summary>Click Me(python)</summary>
 
 ```python
@@ -478,7 +478,7 @@ function showRecent() {
 </details> 
 
 ***
-### Show the Best Sandwich Combination (TOP 10)
+### 🥇 Show the Best Sandwich Combination (TOP 10)
 Show Top 10 sandwich combinations. (In the order of popularity)
 <details><summary>Click Me(python)</summary>
 
@@ -633,7 +633,7 @@ function showPopular() {
 
 
 ***
-### Click Like Button in the Lastest page
+### ❤️ Click Like Button in the Lastest page
 
 <details><summary>Click Me(python)</summary>
 
@@ -668,7 +668,7 @@ function likeSandwich(id) {
 </details> 
 
 ***
-### Click Like Button in the Best Sandwich Combination page
+### 💛 Click Like Button in the Best Sandwich Combination page
 
 <details><summary>Click Me(python)</summary>
 
