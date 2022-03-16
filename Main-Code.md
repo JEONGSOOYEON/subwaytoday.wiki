@@ -1,7 +1,7 @@
 ## 🔗 Flask
 ***
 ### Scrawling data<br>
-Using the same Flask GET grammar, saving each ingredients data in the different mongodb collection.
+Saving each ingredients data in the different mongodb collection.
 + Collection name
   + a_sandwich
   + a_bread
@@ -24,7 +24,7 @@ Save user's own combination in userchoice db. <br>
 
 Can choose many sauces, bring user's choice in **list**. <br>
 Except sauce, user just can choose one of each category.
-<details><summary>Click Me</summary>
+<details><summary>Click Me(python)</summary>
 
 ```python
 @app.route('/menu', methods=['POST'])
@@ -47,5 +47,68 @@ def menuPost():
     }
     db.userchoice.insert_one(doc)
     return jsonify({'result': 'success'})
+```
+</details>
+
+<details><summary>Click Me(ajax)</summary>
+
+```js
+
+const submitButton = document.querySelector(".total-btn");
+
+function gogo() {
+  let sauceArr = [];
+  const sandwich = document.querySelector(".sandwich").innerText;
+  const bread = document.querySelector(".bread").innerText;
+  const cheese = document.querySelector(".cheese").innerText;
+  const sauceAll = document.querySelectorAll(".sauce");
+  let comment = $('#input-tip').val()
+
+
+  for (let i = 0; i < sauceAll.length; i++) {
+    let sauces = sauceAll[i].innerText;
+    sauceArr.push(sauces);
+  }
+
+  console.log(sauceArr);
+
+  $.ajax({
+    type: "POST",
+    url: "/menu",
+    traditional: true,
+    async: false,
+    data: {
+      find_give: sandwich,
+      sandwich_give: sandwich,
+      bread_give: bread,
+      sauce_give: sauceArr,
+      cheese_give: cheese,
+      comment_give: comment
+    },
+    success: function (response) {
+      // 성공하면
+      if (response["result"] == "success") {
+
+      }
+    }
+  });
+location.replace('/check');
+}
+
+submitButton.addEventListener("click", gogo);
+```
+</details>
+
+
+
+### Show my combination<br>
+You can see your own combination.
+<details><summary>Click Me</summary>
+
+```python
+@app.route('/check/check', methods=['GET'])
+def last_page():
+    mychoices = list(db.userchoice.find({}, {'_id': False}).sort("_id", -1).limit(1))
+    return jsonify({'all_mychoices': mychoices})
 ```
 </details>
