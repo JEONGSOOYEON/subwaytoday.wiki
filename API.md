@@ -13,8 +13,8 @@ Scrawling each kind of ingredients information from Subway official home page.
   
 ### 2️⃣ Save Userchoice
 ***
+Save User's sandwich combination in mongodb.
 
-You can see your own combination in check page.
 |Function|Methond|URL|Response|
 |--------|-------|---|--------|
 |Save Choice|POST|/menu|{'result': 'success'}|
@@ -25,6 +25,7 @@ You can see your own combination in check page.
 ### 3️⃣ Show my sandwich combination
 
 ***
+You can see your own combination in check page.
 
 |Function|Methond|URL|Response|
 |--------|-------|---|--------|
@@ -36,6 +37,7 @@ You can see your own combination in check page.
 
 ***
 
+Show all latest sandwich combinations.
 |Function|Methond|URL|Response|
 |--------|-------|---|--------|
 |Show New Choice|GET|/listing/list|{'all_mychoices': popular}|
@@ -46,26 +48,30 @@ You can see your own combination in check page.
 
 ***
 
+Show Top 10 sandwich combinations. (in the order of popularity)
 |Function|Methond|URL|Response|
 |--------|-------|---|--------|
 |Show the best combination|GET|/listing/popular|{'all_popularchoices': popular}|
 
 
 
-### 6️⃣ Click Like Button in /listing/popular page
+
+
+### 6️⃣ Click Like Button in the Lastest page
 
 ***
-
-|Function|Methond|URL|Response|
-|--------|-------|---|--------|
-|Click Like|POST|/listing/like|{'msg':'좋아요 완료!'}|
-
-
-
-### 7️⃣ Click Like Button in /listing/list/like page
-
-***
+Response preference clicking by Like Button in the Lastest page.
 
 |Function|Methond|URL|Response|
 |--------|-------|---|--------|
 |Click Like|POST|/listing/list/like|{'msg':'좋아요 완료!'}|
+
+
+### 7️⃣ Click Like Button in the Best Sandwich Combination page
+
+***
+Response preference clicking by Like Button in the Best Sandwich Combination page.
+
+|Function|Methond|URL|Response|
+|--------|-------|---|--------|
+|Click Like|POST|/listing/like|{'msg':'좋아요 완료!'}|
