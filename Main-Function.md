@@ -1,7 +1,7 @@
 It's our Main Function
 
 ## 🥪 Make
-+ You can check the results at once after combining a specific sandwich, bread, cheese, and sauce.
++ You can choose each ingredient(main sandwich, bread, sauce, cheese) to make your own sandwich combination.
 
 ![make](https://user-images.githubusercontent.com/78246605/158601442-8736c5d2-2e72-431f-abe8-9cee6be1af4c.gif)
 
@@ -10,6 +10,7 @@ It's our Main Function
 
 
 ## ❤️ Like
+
 ![like](https://user-images.githubusercontent.com/78246605/158603728-d90bf3ef-7bde-471b-97cc-9b7ad299e78f.gif)
 
 
